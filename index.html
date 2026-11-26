@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MediCare HMS | Hospital Management System</title><link rel="stylesheet" href="styles.css">
+</head><body>
+<div id="toast" aria-live="polite"></div>
+<section id="auth" class="auth">
+  <div class="auth-art"><div class="brand"><b>✚</b> MediCare <span>HMS</span></div><div><small>CONNECTED CARE, MADE SIMPLE</small><h1>Your health journey,<br><em>all in one place.</em></h1><p>Appointments, prescriptions, medical history and care updates in one organized workspace.</p><div class="ticks">✓ Patient-first experience &nbsp; ✓ Clear care workflows</div></div><div class="art-foot">CARE THAT CONNECTS</div></div>
+  <div class="auth-side"><div class="mobile-brand brand"><b>✚</b> MediCare <span>HMS</span></div><small class="kicker">WELCOME TO MEDICARE</small><h2 id="auth-title">Sign in to your account</h2><p id="auth-desc">Access your personalized healthcare workspace.</p>
+  <div class="tabs"><button class="active" data-mode="login">Sign in</button><button data-mode="signup">Create account</button></div>
+  <form id="auth-form"><div id="signup-fields" class="hide"><label>Full name<input id="signup-name" autocomplete="name"></label></div>
+  <label>Email address<input id="email" type="email" required placeholder="you@example.com" autocomplete="email"></label>
+  <label>Password<input id="password" type="password" required minlength="6" placeholder="Enter your password" autocomplete="current-password"></label>
+  <label id="role-wrap" class="hide">Account type<select id="role"><option value="patient">Patient</option><option value="doctor">Doctor</option></select></label>
+  <button class="btn primary wide" id="auth-submit">Sign in <span>→</span></button><p id="auth-error" class="error"></p></form>
+  <div class="demo"><strong>✦ Try a demo account</strong><p>Patient: patient@medicare.com / patient123</p><p>Doctor: doctor@medicare.com / doctor123</p><div><button class="btn outline small" data-demo="patient">Use patient demo</button> <button class="btn outline small" data-demo="doctor">Use doctor demo</button></div></div>
+  <p class="fine">Academic project demo · Data is stored locally in this browser.</p></div>
+</section>
+<div id="app" class="hide">
+<aside id="sidebar"><div class="brand side-brand"><b>✚</b> MediCare <span>HMS</span></div><small class="nav-label">WORKSPACE</small><nav id="nav"></nav><div class="side-bottom"><div class="help"><b>♡ Need help?</b><p>Keep your care journey organized.</p><button data-page="notifications" class="link">View reminders →</button></div><button id="logout" class="logout">↪ &nbsp; Sign out</button></div></aside>
+<main><header class="topbar"><button id="menu" class="menu">☰</button><div class="crumb">Workspace <b>/</b> <strong id="crumb">Dashboard</strong></div><div class="top-right"><span class="demo-pill">● Demo environment</span><button data-page="notifications" class="bell">♧<i id="unread"></i></button><button data-page="profile" class="user-chip"><span id="avatar" class="avatar">P</span><span><b id="user-name">Patient</b><small id="user-role">Patient account</small></span></button></div></header>
+<div class="page-wrap"><div id="content"></div><footer>© 2026 MediCare HMS · SDC Project <span>Prototype only · Not for real clinical use</span></footer></div></main>
+</div><script src="script.js"></script></body></html>
